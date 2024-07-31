@@ -2,7 +2,18 @@
 ![electric-toothbrush-vs-manual-1250x749 (1)](https://github.com/user-attachments/assets/5efac5ac-b6a9-47e6-924e-12205582c0ca)
 
 
-# Introduction
+
+
+
+
+# Table of Contents
+1. [ General Observation](#general-observation)
+2. [Features of an Electric Toothbrush](#features-of-an-electric-toothbrush)
+3. [The Top 3 Best Electric Toothbrushes In India](#the-top-3-best-electric-toothbrushes-in-india)
+4. [Summing Up](#summing-up)
+
+
+# General Observation
 
 In modern dentistry, maintaining good oral hygiene has become a necessity. Everyone wants to take good care of their teeth, and this is the best electric toothbrush in India, which acts as a game changer. Since it helps every individual to keep their teeth clean and provides them with a shiny smile. An electric toothbrush comes with advanced features; therefore, it offers a prolific dental care experience to every individual as compared to traditional manual brushes. 
 
@@ -69,7 +80,7 @@ Next on the list is the Philips Sonicare Protective Clean 6100 electric toothbru
 The third-best electric toothbrush in India happens to be the Colgate ProClinical 150 electric toothbrush. It is a budget-friendly toothbrush option that comes with excellent features. It comes with a slim, lightweight design for the most comfortable usage. Even offers a 2-minute and 30-second timer for deep cleaning activities, and through its sonic vibration mode, it removes plaque with full efficiency. It is a superior choice for those individuals who are using these sorts of toothbrushes for the very first time.
 
 
-## Concluding Thoughts
+## Summing Up
 
 By incorporating these best electric toothbrushes in India into an individual daily oral care routine happens to be a pretty smart move for an individual's overall dental health. If an individual plans to choose from a range of electric toothbrushes, then just go for these top 3 today.
 
