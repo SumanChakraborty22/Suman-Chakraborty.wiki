@@ -48,6 +48,13 @@ Investing in these best electric toothbrushes in India happens to be not only an
 
 To understand them in detail, let an individual explore the top 3 best electric toothbrushes in India.
 
+
+|1|2|3|
+---|---|---|
+|Oral B Pro 2000|Philips Sonicare|Colgate ProClinical 150 Electric Toothbrush
+
+
+
 ### 1) Oral-B Pro 2000 CrossAction Electric Rechargeable Toothbrush
 
 
